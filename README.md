@@ -69,13 +69,3 @@ The application can be deployed as a **Static Site** using Render.
 ## ⚠️ Note
 
 This project demonstrates a front-end checkout workflow. Order processing and confirmation are simulated using JavaScript. It does not currently include a backend server, database, real payment gateway, or actual order processing.
-
-## 👩‍💻 Author
-
-**Kirthika**
-
-GitHub: [kiruthika-024](https://github.com/kiruthika-024)
-
----
-
-⭐ If you find this project useful, feel free to explore the repository!
